@@ -1,0 +1,25 @@
+{
+    "name": "blender-livelink",
+    "version": "1.1.2",
+    "description": "CLI tool to integrate Blender with Vite + Three.js projects",
+    "bin": {
+        "blender-livelink": "./bin/blender-livelink.js"
+    },
+    "keywords": [
+        "blender",
+        "three.js",
+        "vite",
+        "3d",
+        "cli",
+        "live-link"
+    ],
+    "author": "Satyam Kumar",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^4.1.2",
+        "ora": "^5.4.1"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
